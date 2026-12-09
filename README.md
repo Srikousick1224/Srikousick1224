@@ -22,7 +22,7 @@
 | --- | --- |
 | [**Northstar Study**](https://github.com/Srikousick1224/northstar-study) · [Live app ↗](https://northstar-study.vercel.app) | A calm study workspace for semester planning, courses, notes, flashcards, and focused sessions. |
 | [**Open Path Learning**](https://github.com/Srikousick1224/open-path-learning) · [Live course ↗](https://srikousick1224.github.io/open-path-learning/) | A free, bilingual four-week path from a first HTML page to a published web project. |
-| [**AI Voice Customer Support**](https://github.com/Srikousick1224/AI-Voice-Customer-Support) · [Live demo ↗](https://ai-voice-customer-support.streamlit.app/) | A documentation Q&A experiment that returns sourced answers in text and voice. |
+| [**AI Voice Customer Support (fork)**](https://github.com/Srikousick1224/AI-Voice-Customer-Support) · [Live demo ↗](https://ai-voice-customer-support.streamlit.app/) | A forked documentation Q&A experiment that returns sourced answers in text and voice. |
 
 ## 🧰 Tools I’ve been using
 
