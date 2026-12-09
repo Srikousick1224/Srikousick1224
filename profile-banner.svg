@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Harish — building useful things</title>
+  <desc id="desc">A midnight blue banner with a glowing compass motif and the words building small things that move people forward.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1020"/><stop offset=".55" stop-color="#151D38"/><stop offset="1" stop-color="#202B56"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(260 150 -160 277 940 120)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5BE1D0" stop-opacity=".32"/><stop offset="1" stop-color="#5BE1D0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="750" y1="55" x2="1090" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#82F3E0" stop-opacity=".9"/><stop offset="1" stop-color="#8CA7FF" stop-opacity=".15"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="28" fill="url(#glow)"/>
+  <g fill="#D9F7F2" opacity=".7">
+    <circle cx="790" cy="58" r="2"/><circle cx="865" cy="93" r="1.5"/><circle cx="1051" cy="61" r="2"/>
+    <circle cx="1112" cy="147" r="1.5"/><circle cx="768" cy="264" r="1.5"/><circle cx="1008" cy="285" r="2"/>
+    <circle cx="922" cy="42" r="1.2"/><circle cx="1151" cy="237" r="1.2"/>
+  </g>
+  <path d="M770 235c89-115 181-147 337-121M831 292c73-93 149-125 261-119" stroke="url(#line)" stroke-width="1.4" fill="none"/>
+  <circle cx="1012" cy="142" r="69" stroke="#83EBDD" stroke-opacity=".2"/>
+  <circle cx="1012" cy="142" r="48" stroke="#83EBDD" stroke-opacity=".32"/>
+  <path d="m1012 91 13 38 38 13-38 13-13 38-13-38-38-13 38-13 13-38Z" fill="#85F0DF"/>
+  <circle cx="1012" cy="142" r="6" fill="#F4FFFC"/>
+  <text x="82" y="139" fill="#F4F7FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="66" font-weight="750" letter-spacing="3">HARISH</text>
+  <rect x="85" y="165" width="54" height="4" rx="2" fill="#73E8D9"/>
+  <text x="84" y="211" fill="#D6DEF5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="500">BUILDING SMALL THINGS THAT MOVE PEOPLE FORWARD.</text>
+  <text x="85" y="267" fill="#9EABD0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="2.5">LEARNING TOOLS  ·  PRODUCTIVITY  ·  AI EXPERIMENTS</text>
+  <text x="1115" y="296" fill="#A9F3E7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" text-anchor="end" letter-spacing="1.6">IDEAS → USEFUL SOFTWARE</text>
+</svg>
