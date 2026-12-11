@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Ponnivalavan 👋</h1>
+<h1 align="center">Hi, I'm Sri Kousick 👋</h1>
 
 <p align="center">
   <b>Engineering Student · AI & Data Science Enthusiast · Aspiring ML Engineer</b><br/>
